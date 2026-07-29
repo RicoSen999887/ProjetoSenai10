@@ -1,0 +1,39 @@
+body{
+    width: 1000px;
+    height: 1000px;
+    text-align: center;
+    justify-content: center;
+    justify-self: baseline;
+    padding: 50px;
+    margin: 50px;
+    display: block;
+    background-color: rgb(236, 21, 255);
+
+}
+header{
+    background-color: aqua;
+}
+nav{
+    background-color: aquamarine;
+}
+aside{
+    background-color: blue;
+}
+main{
+    background-color: blueviolet;
+}
+article{
+    background-color: chartreuse;
+}
+figure{
+    background-color: chocolate;
+}
+p{
+    background-color: brown;
+}
+section{
+    background-color:cornflowerblue;
+}
+footer{
+    background-color: darkolivegreen;
+}
